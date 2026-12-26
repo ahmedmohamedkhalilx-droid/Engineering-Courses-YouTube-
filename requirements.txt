@@ -2,3 +2,6 @@ fonttools==4.69.1
 numpy==2.5.3
 opencv-python-headless==5.1.0.95
 potracer==0.0.4
+kokoro-onnx==0.7.0
+onnxruntime==1.29.0
+soundfile==0.14.0
