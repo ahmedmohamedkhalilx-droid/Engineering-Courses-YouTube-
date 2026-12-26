@@ -1,0 +1,15 @@
+# main | Why is 40 + 30 not 70?
+a1| Why is forty plus thirty not seventy?
+a2| Two ropes pull on one hook. One pulls to the right with forty newtons. The other pulls up with thirty.
+a3| Most people add them and say seventy newtons.
+a4| That is only true if both ropes pull in the same direction.
+a5| Here they don't. One pulls right, and one pulls up. So they only help each other a little.
+a6| A force is not just a number. It is an arrow. It has a size, and it has a direction.
+a7| So we add the arrows. Draw a line parallel to each rope, and you get a rectangle.
+a8| The diagonal is the real pull on the hook. We call it the resultant.
+a9| Now use Pythagoras. Forty squared plus thirty squared is two thousand five hundred.
+a10| The square root is fifty newtons. Not seventy.
+a11| And the direction? The hook feels one pull, about thirty seven degrees above the horizontal.
+a12| So one rope with fifty newtons, in that direction, does the same job as the two ropes together.
+a13| But what if the ropes are not at ninety degrees? Then Pythagoras does not work, and you need another formula.
+a14| I explain it in the full lesson, on my YouTube channel, The Engineer. +1.5

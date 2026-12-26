@@ -1,0 +1,13 @@
+# main | Which angle goes in the law of cosines?
+d1| Which angle goes in the law of cosines?
+d2| This is a very easy way to lose marks in a Statics exam.
+d3| Two forces act on one point. P is eighty newtons, and Q is fifty. The angle between them is forty degrees.
+d4| You want the resultant. So you write the law of cosines, and you put in forty degrees.
+d5| You get about fifty three newtons. And that is wrong.
+d6| Here is how you can tell. The two forces point almost the same way, so they help each other. The answer must be bigger than eighty.
+d7| So what happened? The formula needs a triangle. And to make a triangle, you move Q to the tip of P.
+d8| Now look at the angle inside. It is not forty anymore.
+d9| It is one hundred and eighty minus forty. That is one hundred and forty degrees.
+d10| Put that in, and you get about one hundred and twenty three newtons. Now it makes sense.
+d11| So remember this. The angle in the formula is the one inside the triangle, across from the resultant.
+d12| The full example, with the direction too, is on my YouTube channel, The Engineer. +1.5

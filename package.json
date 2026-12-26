@@ -8,6 +8,9 @@
     "hf": "HYPERFRAMES_NO_TELEMETRY=1 hyperframes"
   },
   "dependencies": {
+    "@fontsource/barlow": "6.0.0",
+    "@fontsource/kalam": "6.0.0",
+    "@fontsource/stix-two-text": "6.0.0",
     "gsap": "3.15.0",
     "hyperframes": "0.10.75",
     "katex": "0.19.3"
