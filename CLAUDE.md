@@ -13,6 +13,9 @@ If `node_modules/` is missing, run `./setup.sh` first.
 - Formulas use real fractions and subscripts, never underscores or slashes.
 - Drawings and problems are original, not copied from books or slides.
 
+- Full Statics course in long lessons by topic, then shorts that lead to them. Plan: `docs/course-plan.md`. Workflow: `docs/publishing.md`.
+- Never post or schedule anything without the owner's yes to that exact post.
+
 ## Making a video
 - Each video is a HyperFrames project in `videos/<name>/`.
 - Narration: `npm run hf -- tts "Text" --voice am_michael --speed 0.95 --output line1.wav`
