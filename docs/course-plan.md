@@ -2,12 +2,14 @@
 
 Chapter order follows *Vector Mechanics for Engineers: Statics* (Beer, Johnston). The split into lessons is ours, so compare it with the course syllabus. All drawings, wording and problems are original.
 
+Long videos are titled with the lesson name, so people can find them in search. The questions are for the shorts and the first seconds of the lesson.
+
 | No. | Lesson | Hook question |
 |---|---|---|
 | **Chapter 1** | **Introduction** | |
 | 1.1 | Forces, units and Newton's laws | Why does a building push back on you? |
 | **Chapter 2** | **Statics of particles** | |
-| 2.1 | Adding two forces | Two ropes pull one hook. Which way does it go? |
+| 2.1 | Resultant of two forces | Two ropes pull one hook. Which way does it go? |
 | 2.2 | Components of a force | Why split one force into two? |
 | 2.3 | Equilibrium of a particle | How tight is each cable holding a traffic light? |
 | 2.4 | Forces in space | How do you describe a pull in three dimensions? |
@@ -60,11 +62,11 @@ Chapter order follows *Vector Mechanics for Engineers: Statics* (Beer, Johnston)
 | 10.3 | Potential energy and stability | Which balance will hold? |
 
 ## Every lesson
-Target length: 10 to 18 minutes, cut into parts of under 6 minutes with YouTube chapters.
+Target length: about 10 minutes, with YouTube chapters. Each lesson gets 3 shorts of 1 to 2 minutes.
 
 1. Hook question and the answer in one line
 2. The idea, seen on a real object
 3. The rule, built up on screen
-4. A full worked problem with numbers
-5. The common mistake
+4. The common mistake
+5. One full worked example at the end: a problem type from the book, with our own numbers, wording and drawing
 6. A problem for the viewer, and a link to the next lesson

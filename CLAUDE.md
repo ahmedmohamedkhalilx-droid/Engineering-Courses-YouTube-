@@ -14,9 +14,19 @@ If `node_modules/` is missing, run `./setup.sh` first.
 - Drawings and problems are original, not copied from books or slides.
 
 - Full Statics course in long lessons by topic, then shorts that lead to them. Plan: `docs/course-plan.md`. Workflow: `docs/publishing.md`.
+- Long videos: about 10 minutes, titled with the searchable lesson name, one worked example at the end. Shorts: 1 to 2 minutes, titled with a question.
+- Lesson colors: P purple, Q green, R dark, emphasis magenta. Blue and orange keep their fixed meanings.
 - Never post or schedule anything without the owner's yes to that exact post.
 
-## Making a video
+## Making a lesson
+A lesson is `videos/<lesson>/` with `script.txt`, `scenes.js`, `lesson.json` and `publish.md`; its shorts are in `shorts/`. Engine: `tools/engine.js`.
+1. `python3 tools/narrate.py videos/<lesson>/script.txt build/<n>/audio --gap 0.5`
+2. `node tools/build.mjs videos/<lesson> build/<n>`
+3. `NODE_PATH=$(npm root -g) node tools/look.mjs build/<n>` makes contact sheets to look at
+4. `npm run hf -- check build/<n>/parts/<part>`
+5. `tools/render.sh build/<n> renders/<n>/<name>.mp4` (run in the background)
+
+## Making a single test video
 - Each video is a HyperFrames project in `videos/<name>/`.
 - Narration: `npm run hf -- tts "Text" --voice am_michael --speed 0.95 --output line1.wav`
 - Check: `npm run hf -- check videos/<name>`
