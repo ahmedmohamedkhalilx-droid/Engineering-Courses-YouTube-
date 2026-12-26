@@ -1,0 +1,15 @@
+{
+  "name": "engineering-courses-youtube",
+  "private": true,
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "hf": "HYPERFRAMES_NO_TELEMETRY=1 hyperframes"
+  },
+  "dependencies": {
+    "gsap": "3.15.0",
+    "hyperframes": "0.10.75",
+    "katex": "0.19.3"
+  }
+}
