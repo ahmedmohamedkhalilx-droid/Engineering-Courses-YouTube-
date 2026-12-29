@@ -32,7 +32,10 @@ A lesson is `videos/<lesson>/` with `script.txt`, `scenes.js`, `lesson.json` and
 - Check: `npm run hf -- check videos/<name>`
 - Render: `npm run hf -- render videos/<name> --output renders/<name>.mp4`
 
-## 3D scenes (Blender, on trial)
-- Blender runs as a Python module: `.venv-blender/bin/python`. No graphics card here, so it renders with Cycles on the processor, about 3 seconds per 720p frame.
-- Trial scene: `videos/3d-hook-test/scene.py <timings.json> <font.ttf> <out dir> <frames> <percent> <samples>`. It resumes: finished frames are skipped.
-- Look at a few frames with a low percent before a full render.
+## 3D shots (Blender)
+Use 3D for the key moments only: the opening, real objects and the example's setup, about 1 to 2 minutes per lesson. Formulas and step-by-step math stay in the flat style.
+- Kit: `tools/solid3d.py`. Shots of a lesson: `videos/<lesson>/scenes3d.py`, one per part, named after the part.
+- Blender runs as a Python module: `.venv-blender/bin/python`. No graphics card here: about 7 seconds per full HD frame. Equal frames are rendered once, and a stopped render resumes.
+- Look first: `.venv-blender/bin/python videos/<lesson>/scenes3d.py build/<n> <part> 1.5,20 40 6` renders stills at those seconds into `build/<n>/3d/`.
+- Render before step 2, in the background: `... scenes3d.py build/<n> all video 100 6`. `build.mjs` puts the shot behind the drawing; the scene calls `shot({ on, off })`.
+- `Front(ox, oy, ppu, fy)` looks straight at the arrows, so labels and angles in `scenes.js` use the same origin and scale.

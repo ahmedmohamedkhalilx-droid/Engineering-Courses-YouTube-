@@ -15,7 +15,7 @@ hook() {
   label({ tex: '30\\text{ N}', c: C.Q, size: 66, p: (t) => { const q = pol(o, 19 * k, aQ(t)), a = aQ(t) * D2R; return [q[0] - 115 * Math.sin(a), q[1] - 115 * Math.cos(a)]; }, on: S('h3', .4), off });
   label({ note: 'how hard?  which way?', p: [1500, 330], size: 66, on: S('h4', .1), off: S('h5') });
   M('40+30=70\\text{ N}\\,?', 330, S('h5', .1), { x: 1500, off: S('h6'), size: 78 });
-  seg({ a: [1290, 380], b: [1710, 280], c: C.acc, w: 12, on: S('h5', .8), off: S('h6'), grow: .3 });
+  seg({ a: [1230, 385], b: [1770, 275], c: C.acc, w: 12, on: S('h5', .8), off: S('h6'), grow: .3 });
   label({ tex: 'R', size: 78, on: S('h6', .4), off, p: (t) => { const q = r(t), d = [q[0] - o[0], q[1] - o[1]], n = Math.hypot(...d); return [o[0] + d[0] * .5 + 58 * d[1] / n, o[1] + d[1] * .5 - 58 * d[0] / n]; } });
   label({ text: (t) => 'R = ' + tN(Math.sqrt(2500 + 2400 * Math.cos(aQ(t) * D2R))), p: [1560, 280], size: 84, cls: 'num', on: S('h6', .3), off });
   label({ text: 'any two forces, any angle', p: [1560, 370], size: 44, c: C.mut, on: S('h7', .4), off });
@@ -45,8 +45,8 @@ force() {
   arrow({ a: [860, 850], b: [860, 1000], on: S('f5', .3), off: S('f6'), w: 9 }); label({ tex: '\\approx 1\\text{ N}', p: [985, 960], on: S('f5', .4), off: S('f6') });
   // door, a 3D shot
   const d1 = S('f9') + .1, d2 = S('f10') - .1; shot({ on: d1, off: d2 });
-  label({ note: 'opens easily', p: [1430, 420], size: 84, on: S('f9', .25), off: S('f9', .52) }); label({ note: 'barely moves', p: [1430, 420], size: 84, on: S('f9', .75), off: d2 });
-  label({ text: 'far from the hinge', p: [1430, 530], size: 46, c: C.mut, on: S('f9', .3), off: S('f9', .52) }); label({ text: 'near the hinge', p: [1430, 530], size: 46, c: C.mut, on: S('f9', .7), off: d2 });
+  label({ note: 'opens easily', p: [1480, 885], size: 84, on: S('f9', .25), off: S('f9', .52) }); label({ note: 'barely moves', p: [1480, 885], size: 84, on: S('f9', .75), off: d2 });
+  label({ text: 'far from the hinge', p: [1480, 975], size: 46, c: C.mut, on: S('f9', .3), off: S('f9', .52) }); label({ text: 'near the hinge', p: [1480, 975], size: 46, c: C.mut, on: S('f9', .7), off: d2 });
   // arrow anatomy
   const x0 = 480, x1 = 1440, Y = 560, k2 = S('f12') - .2;
   arrow({ a: [x0, Y], b: [x1, Y], c: C.P, w: 26, on: S('f10', .1), off: k2, grow: 1 });
@@ -128,13 +128,13 @@ fin() {
   M('\\sin A=\\dfrac{Q\\,\\sin B}{R}=\\dfrac{30\\,\\sin 90^\\circ}{50}=0.6', 380, S('k2', .1), { x: 1420, size: 56, off: v }); M('A=36.9^\\circ\\approx 37^\\circ', 540, S('k3', .2), { x: 1420, off: v });
   // the answer on the real hook, a 3D shot with the origin and scale of HOOK
   const h = [560, 760]; shot({ on: v, off: n }); label({ tex: '40\\text{ N}', c: C.P, size: 66, p: [h[0] + 280, h[1] + 78], on: v + .2, off: n }); label({ tex: '30\\text{ N}', c: C.Q, size: 66, p: [h[0] - 115, h[1] - 266], on: v + .2, off: n });
-  arc({ o: h, r: 330, a1: 0, a2: 36.87, c: C.acc, w: 7, on: S('k4', .62), off: n, label: { tex: '37^\\circ', d: 62, size: 56 } }); label({ tex: '50\\text{ N}', size: 74, p: [h[0] + 395, h[1] - 385], on: S('k4', .45), off: n });
+  arc({ o: h, r: 330, a1: 0, a2: 36.87, c: C.acc, w: 7, on: S('k4', .62), off: n, label: { tex: '37^\\circ', d: 62, size: 56 } }); label({ tex: '50\\text{ N}', size: 74, p: [h[0] + 190, h[1] - 275], on: S('k4', .45), off: n });
   box({ r: [1520, 330, 560, 130], on: S('k4', .6), off: n }); M('50\\text{ N at }37^\\circ', 330, S('k4', .62), { x: 1520, size: 72, off: n });
   [['Draw the triangle', 'k6'], ['Find the angle inside', 'k7'], ['Law of cosines for the magnitude', 'k8'], ['Law of sines for the direction', 'k9']].forEach(([a, l], i) => { const y = 330 + i * 150; circ({ p: [480, y], r: 42, on: S('k5', .3) + i * .12 }); label({ text: String(i + 1), p: [480, y], c: '#fff', cls: 'b', size: 48, on: S('k5', .3) + i * .12 }); label({ text: a, p: [570, y], align: 'left', size: 64, on: S(l, .05) }); });
   tap([593, 885], S('k1', .3)); tap([970, 635], S('k1', .45)); tap([510, 530], S('k1', .6)); tap(G.p, S('k2', .4)); tap([1580, 380], S('k2', .6)); tap([1800, 380], S('k2', .88)); tap(o, S('k3', .5)); tap([h[0] + 560, h[1] - 420], S('k4', .32)); tap([1520, 330], S('k4', .95)); tap([480, 630], S('k8', .55));
 },
 ex() {
-  head(); const o = [330, 850], k = 6.6, F = forces(o, k, 80, 15, 50, 55), g1 = S('e7') + .1, mv = (t) => ramp(t, S('e7', .6), 1.5), sh = [F.p[0] - o[0], F.p[1] - o[1]], all = PART.dur - .4;
+  label({ text: PART.title, p: [96, 92], align: 'left', size: 48, cls: 'b', on: 0, off: PART.dur - .5 }); const o = [330, 850], k = 6.6, F = forces(o, k, 80, 15, 50, 55), g1 = S('e7') + .1, mv = (t) => ramp(t, S('e7', .6), 1.5), sh = [F.p[0] - o[0], F.p[1] - o[1]], all = PART.dur - .4;
   shot({ on: -9, off: g1 }); // the bolt, cables and first arrows in 3D, same origin and scale; the flat arrows take over at step one
   seg({ a: o, b: [960, 850], dash: true, on: S('e3', .5), off: S('e9') }); arc({ o, r: 300, a1: 0, a2: 15, c: C.P, on: S('e3', .6), off: g1, label: { tex: '15^\\circ', d: 62 } }); arc({ o, r: 205, a1: 0, a2: 55, c: C.Q, on: S('e4', .6), off: g1, label: { tex: '55^\\circ', d: 60, turn: 8 } });
   arrow({ a: o, b: F.p, c: C.P, w: 17, on: g1, grow: .01, label: { tex: 'P', d: -60, size: 64, at: .95, on: S('e3', .15) } });
