@@ -65,7 +65,7 @@ const circ = (o) => { const e = el('circle', { fill: o.fill ?? C.ink, stroke: o.
 function label(o) {
   const e = document.createElement('div'), k = o.tex !== undefined ? 'math' : o.note !== undefined ? 'note' : 'text';
   e.className = 'w ' + k + (o.cls ? ' ' + o.cls : ''); e.style.color = o.c ?? C.ink; e.style.fontSize = (o.size ?? (k === 'note' ? 60 : k === 'math' ? 54 : 44)) + 'px';
-  if (o.width) { e.style.width = o.width + 'px'; e.style.whiteSpace = 'normal'; } if (o.center) e.style.textAlign = 'center';
+  if (o.width) { e.style.width = o.width + 'px'; e.style.whiteSpace = 'normal'; } if (o.center) { e.style.textAlign = 'center'; e.style.textWrap = 'balance'; }
   if (k === 'math') { if (typeof o.tex === 'string') katex.render(o.tex, e, { throwOnError: true, displayMode: !!o.display, strict: false, trust: true }); }
   else e.textContent = k === 'note' ? o.note : typeof o.text === 'string' ? o.text : '';
   dom.append(e); let last = null;
@@ -111,14 +111,21 @@ function rope(o) {
 // Parallelogram or triangle set from two forces: o origin, k px per newton
 const forces = (o, k, P, aP, Q, aQ) => { const p = pol(o, P * k, aP), q = pol(o, Q * k, aQ), r = [p[0] + q[0] - o[0], p[1] + q[1] - o[1]]; return { o, p, q, r, R: Math.hypot(r[0] - o[0], r[1] - o[1]) / k, aR: Math.atan2(o[1] - r[1], r[0] - o[0]) / D2R }; };
 
+// 3D shot behind the drawing (rendered by scenes3d.py); fades with on and off
+function shot(o) { const e = document.getElementById('shot'); if (!e) throw new Error('Render the 3D shot of ' + PART.id + ' first'); items.push((t) => show(e, vis(o, t))); }
 // Pointer: a ring that opens around the thing the voice is talking about
 function tap(p, on, c = C.acc) {
   const e = el('circle', { fill: 'none', stroke: c });
   items.push((t) => { const u = (t - on) / 1.1, q = val(p, t); show(e, u > 0 && u < 1 ? Math.min(1, u * 6) * (1 - u) ** .6 : 0); set(e, { cx: f1(q[0]), cy: f1(q[1]), r: f1(18 + 62 * ease(clamp(u))), 'stroke-width': f1(12 * (1 - clamp(u)) + 3) }); });
 }
-// Burned-in captions for shorts: a few words at a time, timed by length
+// Burned-in captions for shorts: short phrases that never run past a full stop, timed by length
 function captions(p, o = {}) {
-  const c = []; PART.lines.forEach((l) => { const w = l.text.split(' '), n = Math.ceil(w.length / 6), k = Math.ceil(w.length / n); let t = l.start; for (let i = 0; i < w.length; i += k) { const s = w.slice(i, i + k).join(' '), d = l.dur * s.length / l.text.length; c.push([t, s]); t += d; } });
+  const c = [];
+  const cut = (s) => { // split long text at a comma, else before a joining word near the middle
+    if (s.length <= 44) return [s]; const w = s.split(' '), n = w.length; let best = 0, cost = 1e9;
+    for (let i = 2; i <= n - 2; i++) { const k = Math.abs(i - n / 2) + (/[,;:]$/.test(w[i - 1]) ? 0 : /^(and|or|but|so|with|to|in|on|at|of|for|from|is|are|then|than|that|because|when|without|above|between|across|minus|plus|you|we|they)$/i.test(w[i]) ? 2 : 6) + (/^(the|a|an|of|to|in|at|is|and|not|one|two|by)$/i.test(w[i - 1]) ? 4 : 0) + (/^hundred$/.test(w[i - 1]) && w[i] === 'and' ? 9 : 0); if (k < cost) { cost = k; best = i; } }
+    return [...cut(w.slice(0, best).join(' ')), ...cut(w.slice(best).join(' '))]; };
+  PART.lines.forEach((l) => { let t = l.start; for (const s of l.text.split(/(?<=[.?!])\s+/).flatMap(cut)) { c.push([t, s]); t += l.dur * (s.length + 1) / (l.text.length + 1); } });
   label({ text: (t) => { let s = c[0][1]; for (const [a, x] of c) if (t >= a - .05) s = x; return s; }, p, size: 60, cls: 'b', width: 790, center: true, on: 0, ...o });
 }
 function start() {
