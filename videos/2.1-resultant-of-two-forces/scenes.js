@@ -16,7 +16,7 @@ hook() {
   label({ note: 'how hard?  which way?', p: [1500, 330], size: 66, on: S('h4', .1), off: S('h5') });
   M('40+30=70\\text{ N}\\,?', 330, S('h5', .1), { x: 1500, off: S('h6'), size: 78 });
   seg({ a: [1230, 385], b: [1770, 275], c: C.acc, w: 12, on: S('h5', .8), off: S('h6'), grow: .3 });
-  label({ tex: 'R', size: 78, on: S('h6', .4), off, p: (t) => { const q = r(t), d = [q[0] - o[0], q[1] - o[1]], n = Math.hypot(...d); return [o[0] + d[0] * .5 + 58 * d[1] / n, o[1] + d[1] * .5 - 58 * d[0] / n]; } });
+  label({ tex: 'R', size: 78, on: S('h6', .4), off, p: (t) => { const q = r(t), d = [q[0] - o[0], q[1] - o[1]], n = Math.hypot(...d); return [o[0] + d[0] * .5 + 82 * d[1] / n, o[1] + d[1] * .5 - 82 * d[0] / n]; } });
   label({ text: (t) => 'R = ' + tN(Math.sqrt(2500 + 2400 * Math.cos(aQ(t) * D2R))), p: [1560, 280], size: 84, cls: 'num', on: S('h6', .3), off });
   label({ text: 'any two forces, any angle', p: [1560, 370], size: 44, c: C.mut, on: S('h7', .4), off });
   label({ text: 'STATICS  2.1', p: [160, 250], align: 'left', size: 44, cls: 'b', c: C.mut, on: S('h8') + .1 });
