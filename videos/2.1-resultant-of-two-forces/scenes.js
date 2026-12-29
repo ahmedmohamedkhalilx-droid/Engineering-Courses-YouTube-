@@ -10,7 +10,7 @@ hook() {
   const o = [560, 760], k = 14, card = S('h8') - .3; shot({ on: -9, off: card });
   const aQ = (t) => { const u = clamp((t - S('h7', .25)) / (LINES.h7.dur * .75)); return 90 - 50 * Math.sin(u * Math.PI * 2) * Math.sin(u * Math.PI); };
   const off = card, r = (t) => { const q = pol(o, 30 * k, aQ(t)); return [q[0] + 40 * k, q[1]]; };
-  label({ text: 'How hard is the hook pulled?', p: [760, 92], align: 'left', size: 56, cls: 'b', on: S('h2', .05), off });
+  label({ text: 'How hard is the hook pulled?', p: [760, 92], align: 'left', size: 56, cls: 'b', on: S('h2', .05), off: S('h7') });
   label({ tex: '40\\text{ N}', c: C.P, size: 66, p: [o[0] + 20 * k, o[1] + 78], on: S('h2', .4), off });
   label({ tex: '30\\text{ N}', c: C.Q, size: 66, p: (t) => { const q = pol(o, 19 * k, aQ(t)), a = aQ(t) * D2R; return [q[0] - 115 * Math.sin(a), q[1] - 115 * Math.cos(a)]; }, on: S('h3', .4), off });
   label({ note: 'how hard?  which way?', p: [1500, 330], size: 66, on: S('h4', .1), off: S('h5') });
