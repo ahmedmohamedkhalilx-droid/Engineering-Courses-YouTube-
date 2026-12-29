@@ -16,5 +16,16 @@ mkdir -p ~/.claude/skills/p5-paint-animation
 cp -r "$tmp/skills/p5-paint-animation/." ~/.claude/skills/p5-paint-animation/
 rm -rf "$tmp"
 sh ~/.claude/skills/p5-paint-animation/scripts/setup.sh
+# Blender 5.3 as a Python module (about 430 MB, needs Python 3.13) and eight Blender skills (fixed version)
+python3 -m venv --system-site-packages .venv-blender
+.venv-blender/bin/pip install -q bpy==5.3.1 brotli
+BL=d26a1324ab74b5e1b952b1f7d5e776231d3aae8e
+tmp=$(mktemp -d)
+curl -fsSL "https://codeload.github.com/EL4CTEO/blender-skills/tar.gz/$BL" | tar xz -C "$tmp" --strip-components=1
+for k in core scene-setup animation hardsurface-modeling camera-framing lighting-lookdev pbr-materials rendering; do
+  mkdir -p ~/.claude/skills/blender-$k
+  cp -r "$tmp/skills/blender-$k/." ~/.claude/skills/blender-$k/
+done
+rm -rf "$tmp"
 # The voice model (about 340 MB) downloads by itself on the first narration.
 npx hyperframes doctor

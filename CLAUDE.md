@@ -31,3 +31,8 @@ A lesson is `videos/<lesson>/` with `script.txt`, `scenes.js`, `lesson.json` and
 - Narration: `npm run hf -- tts "Text" --voice am_michael --speed 0.95 --output line1.wav`
 - Check: `npm run hf -- check videos/<name>`
 - Render: `npm run hf -- render videos/<name> --output renders/<name>.mp4`
+
+## 3D scenes (Blender, on trial)
+- Blender runs as a Python module: `.venv-blender/bin/python`. No graphics card here, so it renders with Cycles on the processor, about 3 seconds per 720p frame.
+- Trial scene: `videos/3d-hook-test/scene.py <timings.json> <font.ttf> <out dir> <frames> <percent> <samples>`. It resumes: finished frames are skipped.
+- Look at a few frames with a low percent before a full render.
