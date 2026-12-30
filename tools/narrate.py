@@ -2,7 +2,7 @@
 Usage: python3 tools/narrate.py <script.txt> <out dir> [--voice am_michael] [--speed 0.95] [--gap 0.38] [--studio]
 With --studio, --voice is the name of a voice saved in VoiceStudio, running on this machine (tools/voicestudio.sh start).
 Script lines: '# part | title' starts a part; 'key| text +1.5' is a spoken line, with extra silence after it."""
-import argparse, hashlib, json, math, os, re, sys, urllib.error, urllib.request
+import argparse, hashlib, io, json, math, os, re, sys, urllib.error, urllib.request
 import numpy as np, soundfile as sf
 a = argparse.ArgumentParser(); a.add_argument('script'); a.add_argument('out')
 a.add_argument('--voice', default='am_michael'); a.add_argument('--speed', type=float, default=.95); a.add_argument('--gap', type=float, default=.38)
@@ -17,12 +17,12 @@ if not a.studio:
     if len(found) < 2: sys.exit('Voice model missing. Run once: npm run hf -- tts "hello" --output /tmp/hello.wav')
     from kokoro_onnx import Kokoro
 def studio(text):
-    """One line as 24 kHz sound from VoiceStudio's VoxCPM2 (Apache 2.0). Its default model, OmniVoice, is non-commercial: never use it."""
-    body = json.dumps(dict(model='voxcpm2', input=text, voice=a.voice, speed=a.speed, language='en', seed=11, response_format='pcm')).encode()
+    """One line as 48 kHz sound from VoiceStudio's VoxCPM2 (Apache 2.0). Its default model, OmniVoice, is non-commercial: never use it."""
+    body = json.dumps(dict(model='voxcpm2', input=text, voice=a.voice, speed=a.speed, language='en', seed=11, response_format='wav')).encode()
     q = urllib.request.Request('http://127.0.0.1:3900/v1/audio/speech', body, {'Content-Type': 'application/json'})
-    try: return np.frombuffer(urllib.request.urlopen(q, timeout=1200).read(), dtype='<i2').astype('float32') / 32768
+    try: s, sr = sf.read(io.BytesIO(urllib.request.urlopen(q, timeout=1200).read()), dtype='float32'); assert sr == SR; return s
     except urllib.error.HTTPError as e: sys.exit(f'VoiceStudio refused ({e.code}): {e.read().decode()[:400]}')
-k = None; SR = 24000; os.makedirs(a.out + '/lines', exist_ok=True)
+k = None; SR = 48000 if a.studio else 24000; os.makedirs(a.out + '/lines', exist_ok=True)
 parts, start = [], 0.0
 for raw in open(a.script, encoding='utf-8'):
     raw = raw.strip()
