@@ -4,3 +4,4 @@ renders/
 .hyperframes/
 build/
 .venv-blender/
+__pycache__/

@@ -14,7 +14,7 @@ If `node_modules/` is missing, run `./setup.sh` first.
 - Drawings and problems are original, not copied from books or slides.
 
 - Full Statics course in long lessons by topic, then shorts that lead to them. Plan: `docs/course-plan.md`. Workflow: `docs/publishing.md`.
-- Long videos: about 10 minutes, titled with the searchable lesson name, one worked example at the end. Shorts: 1 to 2 minutes, titled with a question.
+- Long videos: about 10 minutes, titled with the searchable lesson name, one worked example at the end. Shorts: 1 to 2 minutes, titled with a question, in the same style as the long video (Blender 3D and motion graphics).
 - Lesson colors: P purple, Q green, R dark, emphasis magenta. Blue and orange keep their fixed meanings.
 - Never post or schedule anything without the owner's yes to that exact post.
 
@@ -33,7 +33,8 @@ A lesson is `videos/<lesson>/` with `script.txt`, `scenes.js`, `lesson.json` and
 - Render: `npm run hf -- render videos/<name> --output renders/<name>.mp4`
 
 ## 3D shots (Blender)
-Use 3D for the key moments only: the opening, real objects and the example's setup, about 1 to 2 minutes per lesson. Formulas and step-by-step math stay in the flat style.
+Shorts are in 3D throughout: `videos/<lesson>/shorts/scenes3d.py`, vertical, with the text on a white card.
+In long lessons, use 3D for the key moments only: the opening, real objects and the example's setup, about 1 to 2 minutes per lesson. Formulas and step-by-step math stay in the flat style.
 - Kit: `tools/solid3d.py`. Shots of a lesson: `videos/<lesson>/scenes3d.py`, one per part, named after the part.
 - Blender runs as a Python module: `.venv-blender/bin/python`. No graphics card here: about 7 seconds per full HD frame. Equal frames are rendered once, and a stopped render resumes.
 - Look first: `.venv-blender/bin/python videos/<lesson>/scenes3d.py build/<n> <part> 1.5,20 40 6` renders stills at those seconds into `build/<n>/3d/`.

@@ -2,16 +2,14 @@ const Q = (on = 0, off) => label({ text: PART.title, p: [540, 356], size: 80, cl
 const M = (tex, y, on, o = {}) => label({ tex, p: [540, y], on, size: 76, ...o });
 const full = (k) => { label({ text: 'Full lesson on YouTube', p: [540, 780], size: 62, c: C.mut, on: S(k) }); label({ text: 'Resultant of Two Forces', p: [540, 895], size: 80, cls: 'b', on: S(k, .2) }); label({ note: 'The Engineer', p: [540, 1080], size: 120, on: S(k, .4) }); };
 captions([540, 1590]);
+// The 3D shot draws the bolt, ropes and arrows; same origin and scale as in shorts/scenes3d.py
 const o = [365, 1140], k = 9, Z = S('b13') - .2;
 const th = (t) => { let a = 0; for (const [l, f, to] of [['b5', .2, 40], ['b6', 0, 60], ['b7', 0, 90], ['b8', .2, 120], ['b10', 0, 180]]) a = mix(a, to, ramp(t, S(l, f), 1.3)); return mix(a, 45, ramp(t, S('b11', .5), 3)); };
 const p = [o[0] + 40 * k, o[1]], q = (t) => pol(o, 30 * k, th(t)), r = (t) => [q(t)[0] + 40 * k, q(t)[1]];
-Q(0, Z);
-circ({ p: o, r: 20, on: 0, off: Z });
-arrow({ a: o, b: p, c: C.P, w: 22, on: S('b1', .2), off: Z, label: { tex: '40\\text{ N}', d: -76, size: 66 } });
-arrow({ a: (t) => [o[0], o[1] - 34 * (1 - ramp(t, S('b5', .2), 1))], b: (t) => [q(t)[0], q(t)[1] - 34 * (1 - ramp(t, S('b5', .2), 1))], c: C.Q, w: 22, on: S('b1', .5), off: Z });
-label({ tex: '30\\text{ N}', c: C.Q, size: 66, on: S('b3', .6), off: Z, p: (t) => { const a = th(t) * D2R, m = pol(o, 15 * k, th(t)), d = 58 + 46 * Math.sin(a); return [m[0] - Math.sin(a) * d, m[1] - Math.cos(a) * d - 34 * (1 - ramp(t, S('b5', .2), 1))]; } });
-seg({ a: p, b: r, dash: true, c: C.Q, on: S('b5', .2), off: Z }); seg({ a: q, b: r, dash: true, c: C.P, on: S('b5', .2), off: Z });
-arrow({ a: (t) => [o[0], o[1] + 165 * (1 - ramp(t, S('b5', .2), 1))], b: (t) => [(ramp(t, S('b5', .2), 1) < 1 ? o[0] + 70 * k * (1 - ramp(t, S('b5', .2), 1)) + (r(t)[0] - o[0]) * ramp(t, S('b5', .2), 1) : r(t)[0]), r(t)[1] + 165 * (1 - ramp(t, S('b5', .2), 1))], w: 26, on: S('b4', .5), off: Z });
+Q(0, Z); shot({ on: -9, off: Z });
+art({ on: -9, off: Z }, (g) => el('rect', { x: 20, y: 180, width: 1040, height: 590, rx: 36, fill: '#FFFFFF', opacity: .93 }, g)); // card that keeps the text clear of the ropes
+label({ tex: '40\\text{ N}', c: C.P, size: 66, p: [o[0] + 24 * k, o[1] + 78], on: S('b3', .25), off: Z });
+label({ tex: '30\\text{ N}', c: C.Q, size: 66, on: S('b3', .75), off: Z, p: (t) => { const a = th(t) * D2R, m = pol(o, 15 * k, th(t)), d = 88 + 20 * Math.sin(a); return [m[0] - Math.sin(a) * d, m[1] - Math.cos(a) * d - 34 * (1 - ramp(t, S('b5', .2), 1))]; } });
 label({ text: (t) => 'R = ' + Math.sqrt(2500 + 2400 * Math.cos(th(t) * D2R)).toFixed(0) + ' N', p: [540, 590], size: 132, cls: 'num', on: S('b4', .5), off: Z });
 label({ text: (t) => 'angle  ' + th(t).toFixed(0) + '°', p: [540, 715], size: 66, cls: 'num', c: C.mut, on: S('b5', .2), off: Z });
 label({ note: 'the most you can get', p: [540, 715], size: 72, on: S('b4', .75), off: S('b5') });

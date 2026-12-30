@@ -58,5 +58,5 @@ def door(M, S):
         a = math.radians(38 * ramp(t, S('f9', .22), 1.1) * (1 - ramp(t, S('f9', .55), .5)) + 5 * ramp(t, S('f9', .72), 1)); g.rotation_euler = (0, 0, a); second = t > S('f9', .56)
         r, u = (.16, ramp(t, S('f9', .62), .5)) if second else (1.7, ramp(t, S('f9', .08), .5) * (1 - ramp(t, S('f9', .5), .3))); n = Vector((-math.sin(a), math.cos(a), 0)); tip = Vector((r * math.cos(a), r * math.sin(a), 1.3)) - n * .1; A.set(tip - n * 1.25, n, 1.25, u)
     return update
-run({'hook': ('hook', hook, lambda S: 0, lambda S: S('h8') + .3), 'force': ('force', door, lambda S: S('f9') - .1, lambda S: S('f10') + .4),
+if __name__ == '__main__': run({'hook': ('hook', hook, lambda S: 0, lambda S: S('h8') + .3), 'force': ('force', door, lambda S: S('f9') - .1, lambda S: S('f10') + .4),
      'fin': ('fin', answer, lambda S: S('k4') - .3, lambda S: S('k5') + .4), 'ex': ('ex', bolt, lambda S: 0, lambda S: S('e7') + .6)})
