@@ -1,13 +1,14 @@
 """Turn a lesson script into narration, timings and subtitles.
-Usage: python3 tools/narrate.py <script.txt> <out dir> [--voice am_michael] [--speed 0.95] [--gap 0.38] [--studio]
-With --studio, --voice is the name of a voice saved in VoiceStudio, running on this machine (tools/voicestudio.sh start).
+Usage: python3 tools/narrate.py <script.txt> <out dir> [--gap 0.38] [--voice narrator] [--speed 1] [--seed 34] [--kokoro]
+The voice comes from VoiceStudio on this machine: run tools/voicestudio.sh start, and once tools/voicestudio.sh voice.
+To redo a bad line, delete its file in <out dir>/lines and run again with another --seed. --kokoro uses the old quick voices (am_michael, 0.95).
 Script lines: '# part | title' starts a part; 'key| text +1.5' is a spoken line, with extra silence after it."""
 import argparse, hashlib, io, json, math, os, re, sys, urllib.error, urllib.request
 import numpy as np, soundfile as sf
 a = argparse.ArgumentParser(); a.add_argument('script'); a.add_argument('out')
-a.add_argument('--voice', default='am_michael'); a.add_argument('--speed', type=float, default=.95); a.add_argument('--gap', type=float, default=.38)
-a.add_argument('--studio', action='store_true')
-a = a.parse_args()
+a.add_argument('--voice', default='narrator'); a.add_argument('--speed', type=float, default=1); a.add_argument('--seed', type=int, default=34); a.add_argument('--gap', type=float, default=.38)
+a.add_argument('--kokoro', action='store_true')
+a = a.parse_args(); a.studio = not a.kokoro
 if not a.studio:
     home = os.path.expanduser('~/.cache/hyperframes'); found = {}
     for r, _, fs in os.walk(home):
@@ -18,7 +19,7 @@ if not a.studio:
     from kokoro_onnx import Kokoro
 def studio(text):
     """One line as 48 kHz sound from VoiceStudio's VoxCPM2 (Apache 2.0). Its default model, OmniVoice, is non-commercial: never use it."""
-    body = json.dumps(dict(model='voxcpm2', input=text, voice=a.voice, speed=a.speed, language='en', seed=11, response_format='wav')).encode()
+    body = json.dumps(dict(model='voxcpm2', input=text, voice=a.voice, speed=a.speed, language='en', seed=a.seed, response_format='wav')).encode()
     q = urllib.request.Request('http://127.0.0.1:3900/v1/audio/speech', body, {'Content-Type': 'application/json'})
     try: s, sr = sf.read(io.BytesIO(urllib.request.urlopen(q, timeout=1200).read()), dtype='float32'); assert sr == SR; return s
     except urllib.error.HTTPError as e: sys.exit(f'VoiceStudio refused ({e.code}): {e.read().decode()[:400]}')
@@ -38,7 +39,7 @@ for raw in open(a.script, encoding='utf-8'):
         else:
             k = k or Kokoro(found['m'], found['v'])
             s, sr = k.create(text, voice=a.voice, speed=a.speed, lang='en-us'); assert sr == SR
-        sf.write(f, s, SR)
+        sf.write(f, s, SR); print(key, flush=True)
     parts[-1]['lines'].append(dict(key=key, text=text, file=f, dur=sf.info(f).duration, extra=extra))
 mix, srt, n = [], [], 0
 stamp = lambda s: '%02d:%02d:%02d,%03d' % (s//3600, s//60 % 60, s % 60, round(s % 1*1000) % 1000)

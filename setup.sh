@@ -27,5 +27,5 @@ for k in core scene-setup animation hardsurface-modeling camera-framing lighting
   cp -r "$tmp/skills/blender-$k/." ~/.claude/skills/blender-$k/
 done
 rm -rf "$tmp"
-# The voice model (about 340 MB) downloads by itself on the first narration.
+# The narrator's voice is a separate, larger install (about 14 GB): tools/voicestudio.sh install
 npx hyperframes doctor
