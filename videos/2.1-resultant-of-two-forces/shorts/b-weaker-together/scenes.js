@@ -9,7 +9,7 @@ const p = [o[0] + 40 * k, o[1]], q = (t) => pol(o, 30 * k, th(t)), r = (t) => [q
 Q(0, Z); shot({ on: -9, off: Z });
 art({ on: -9, off: Z }, (g) => el('rect', { x: 20, y: 180, width: 1040, height: 590, rx: 36, fill: '#FFFFFF', opacity: .93 }, g)); // card that keeps the text clear of the ropes
 label({ tex: '40\\text{ N}', c: C.P, size: 66, p: [o[0] + 24 * k, o[1] + 78], on: S('b3', .25), off: Z });
-label({ tex: '30\\text{ N}', c: C.Q, size: 66, on: S('b3', .75), off: Z, p: (t) => { const a = th(t) * D2R, m = pol(o, 15 * k, th(t)), d = 88 + 20 * Math.sin(a); return [m[0] - Math.sin(a) * d, m[1] - Math.cos(a) * d - 34 * (1 - ramp(t, S('b5', .2), 1))]; } });
+label({ tex: '30\\text{ N}', c: C.Q, size: 66, on: S('b3', .75), off: Z, p: (t) => { const a = th(t) * D2R, m = pol(o, 15 * k, th(t)), d = 88 + 20 * Math.sin(a); return [m[0] - Math.sin(a) * d - 60 * Math.max(0, -Math.cos(a)) ** 4, m[1] - Math.cos(a) * d - 34 * (1 - ramp(t, S('b5', .2), 1))]; } });
 label({ text: (t) => 'R = ' + Math.sqrt(2500 + 2400 * Math.cos(th(t) * D2R)).toFixed(0) + ' N', p: [540, 590], size: 132, cls: 'num', on: S('b4', .5), off: Z });
 label({ text: (t) => 'angle  ' + th(t).toFixed(0) + '°', p: [540, 715], size: 66, cls: 'num', c: C.mut, on: S('b5', .2), off: Z });
 label({ note: 'the most you can get', p: [540, 715], size: 72, on: S('b4', .75), off: S('b5') });
