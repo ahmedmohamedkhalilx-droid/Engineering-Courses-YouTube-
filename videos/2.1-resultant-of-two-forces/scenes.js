@@ -80,7 +80,7 @@ para() {
   arrow({ a: o3, b: p3, c: C.P, w: 17, on: n, grow: .3, label: { tex: '40\\text{ N}', d: -54 } }); arrow({ a: o3, b: q, c: C.Q, w: 17, on: n, grow: .3, label: { tex: '30\\text{ N}', d: 88, at: .7 } }); arc({ o: o3, r: 95, a1: 0, a2: th, c: C.mut, on: n }); arrow({ a: o3, b: r, w: 21, on: n, grow: .4 });
   label({ text: (t) => 'angle  ' + th(t).toFixed(0) + '°', p: [1560, 330], cls: 'num', size: 56, c: C.mut, on: n }); label({ text: (t) => 'R = ' + tN(Math.sqrt(2500 + 2400 * Math.cos(th(t) * D2R)), 1), p: [1560, 430], cls: 'num', size: 84, on: n });
   label({ note: 'helping each other', p: [1560, 570], on: S('p19', .55), off: S('p20') }); label({ note: 'fighting each other', p: [1560, 570], on: S('p20', .55), off: S('p21') }); label({ note: 'different angle, different answer', p: [1000, 230], on: S('p21', .3) });
-  tap([x + 55, 760], S('p4', .92)); tap([1520, 670], S('p5', .15)); tap([1520, 360], S('p5', .75)); tap([1520, 670], S('p5', .92)); tap(F.p, S('p7', .75)); tap(F.q, S('p7', .9)); tap(F.p, S('p8', .1)); tap(F.q, S('p9', .05)); tap(o3, S('p18', .4)); tap(o3, S('p18', .75)); tap(o, S('p13', .4)); tap(F.r, S('p13', .7));
+  tap([x + 55, 760], S('p4', .92)); tap([1610, 670], S('p5', .15)); tap([1610, 360], S('p5', .75)); tap([1610, 670], S('p5', .92)); tap(F.p, S('p7', .75)); tap(F.q, S('p7', .9)); tap(F.p, S('p8', .1)); tap(F.q, S('p9', .05)); tap(o3, S('p18', .4)); tap(o3, S('p18', .75)); tap(o, S('p13', .4)); tap(F.r, S('p13', .7));
 },
 tri() {
   head(); const o = [330, 840], F = forces(o, 13, 40, 10, 30, 65), sh = [F.p[0] - o[0], F.p[1] - o[1]], mv = (t) => ramp(t, S('t3', .1), 1.6), A = S('t6') - .2;
@@ -131,7 +131,7 @@ fin() {
   arc({ o: h, r: 330, a1: 0, a2: 36.87, c: C.acc, w: 7, on: S('k4', .62), off: n, label: { tex: '37^\\circ', d: 62, size: 56 } }); label({ tex: '50\\text{ N}', size: 74, p: [h[0] + 190, h[1] - 275], on: S('k4', .45), off: n });
   box({ r: [1520, 330, 560, 130], on: S('k4', .6), off: n }); M('50\\text{ N at }37^\\circ', 330, S('k4', .62), { x: 1520, size: 72, off: n });
   [['Draw the triangle', 'k6'], ['Find the angle inside', 'k7'], ['Law of cosines for the magnitude', 'k8'], ['Law of sines for the direction', 'k9']].forEach(([a, l], i) => { const y = 330 + i * 150; circ({ p: [480, y], r: 42, on: S('k5', .3) + i * .12 }); label({ text: String(i + 1), p: [480, y], c: '#fff', cls: 'b', size: 48, on: S('k5', .3) + i * .12 }); label({ text: a, p: [570, y], align: 'left', size: 64, on: S(l, .05) }); });
-  tap([593, 885], S('k1', .3)); tap([970, 635], S('k1', .45)); tap([510, 530], S('k1', .6)); tap(G.p, S('k2', .4)); tap([1580, 380], S('k2', .6)); tap([1800, 380], S('k2', .88)); tap(o, S('k3', .5)); tap([h[0] + 560, h[1] - 420], S('k4', .32)); tap([1520, 330], S('k4', .95)); tap([480, 630], S('k8', .55));
+  tap([593, 885], S('k1', .3)); tap([970, 635], S('k1', .45)); tap([510, 530], S('k1', .6)); tap(G.p, S('k2', .4)); tap([1580, 380], S('k2', .6)); tap([1800, 380], S('k2', .88)); tap(o, S('k3', .5)); tap([h[0] + 560, h[1] - 420], S('k4', .32)); tap([1632, 330], S('k4', .95)); tap([480, 630], S('k8', .55));
 },
 ex() {
   label({ text: PART.title, p: [96, 92], align: 'left', size: 48, cls: 'b', on: 0, off: PART.dur - .5 }); const o = [330, 850], k = 6.6, F = forces(o, k, 80, 15, 50, 55), g1 = S('e7') + .1, mv = (t) => ramp(t, S('e7', .6), 1.5), sh = [F.p[0] - o[0], F.p[1] - o[1]], all = PART.dur - .4;
