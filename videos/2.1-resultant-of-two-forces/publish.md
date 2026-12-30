@@ -8,13 +8,13 @@
 How to find the resultant of two forces in Statics, using the parallelogram law, the triangle rule, the law of cosines and the law of sines. One full example is solved step by step at the end.
 
 0:00 The resultant of two forces
-0:50 What is a force?
-2:07 The parallelogram law
-3:48 The triangle rule
-4:47 The law of cosines and the law of sines
-6:12 Back to our hook
-6:54 Example: two cables on a bolt
-9:04 What to remember
+0:46 What is a force?
+1:55 The parallelogram law
+3:26 The triangle rule
+4:21 The law of cosines and the law of sines
+5:36 Back to our hook
+6:15 Example: two cables on a bolt
+8:12 What to remember
 
 Your turn: P is 60 N along the horizontal, and Q is 40 N at 60° above it. Find R and its angle, and write your answer in the comments.
 
