@@ -12,6 +12,7 @@ If `node_modules/` is missing, run `./setup.sh` first.
 - Until the handwriting is captured, Kalam is only a placeholder.
 - Formulas use real fractions and subscripts, never underscores or slashes.
 - Drawings and problems are original, not copied from books or slides.
+- Lessons and shorts explain a topic the way the course textbook does (Beer and Johnston, Statics): the same order of ideas, terms and methods, in our own words. Examples follow its pattern: strategy, solution (by drawing, then exact), then look back and check.
 
 - Full Statics course in long lessons by topic, then shorts that lead to them. Plan: `docs/course-plan.md`. Workflow: `docs/publishing.md`.
 - Long videos: about 10 minutes, titled with the searchable lesson name, one worked example at the end. Shorts: 1 to 2 minutes, titled with a question, in the same style as the long video (Blender 3D and motion graphics).

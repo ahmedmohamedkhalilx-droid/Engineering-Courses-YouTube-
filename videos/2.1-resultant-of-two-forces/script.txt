@@ -7,28 +7,24 @@ h5| If you said seventy newtons, you are not alone. But it is wrong.
 h6| The real answer is fifty newtons, and it points somewhere between the two ropes.
 h7| By the end of this lesson, you will be able to find that answer for any two forces, at any angle.
 h8| This is Statics, lesson two point one. The resultant of two forces.
-h9| First we look at what a force really is. Then the parallelogram law, and the triangle rule.
-h10| After that, two formulas that do the math for us. And at the end, one full example, step by step. +0.8
-# force | What is a force?
+h9| First, we look at the force itself, and at the parallelogram law. Then we see what makes a force a vector.
+h10| After that, the rules for adding vectors. And at the end, one full problem, solved in two ways. +0.8
+# force | The force on a particle
 f1| Let's start with the force itself.
 f2| A force is a push or a pull that one body applies on another.
 f3| To describe it, you need three things.
-f4| The first is the magnitude. That is how strong it is. We measure it in newtons.
-f5| One newton is small. It is about the weight of a small apple.
-f6| The second is the direction. A pull to the right and a pull to the left do very different things.
-f7| We give the direction as an angle, measured from a line we choose. Usually that line is the horizontal.
-f8| The third is the point of application. That is where the force acts.
+g1| The first is the point of application. That is where the force acts.
 f9| Push a door near the handle, and it opens easily. Push it near the hinge, and it barely moves.
-f10| We draw a force as an arrow. The length shows the magnitude. The arrow head shows the direction.
+g2| The second is the magnitude. That is how strong the force is. We measure it in newtons.
+f5| One newton is small. It is about the weight of a small apple.
+g3| The third is the direction. And the direction has two parts.
+g4| One is the line of action. That is the straight line the force acts along. We give its angle from a line we choose, and usually that is the horizontal.
+g5| The other is the sense. That is which way the force points along the line. We show it with the arrow head.
+g6| So we draw a force as an arrow, and we can draw it to scale.
 f11| So if ten newtons is one centimeter, then forty newtons is four centimeters.
-f12| Something that has a magnitude and a direction, and adds in the way you are about to see, is called a vector.
 f13| In this lesson, both forces act on the same point. So we treat the hook as a particle. That means we ignore its size. +0.8
 # para | The parallelogram law
-p1| Now let's add two forces. Start with the easy cases.
-p3| If both ropes pull in the same direction, the forces simply add. Forty plus thirty is seventy newtons.
-p4| If they pull in opposite directions, they subtract. Forty minus thirty is ten newtons.
-p5| But most of the time, the forces are at an angle. Then the answer is somewhere between ten and seventy.
-p6| Here is how to find it.
+q1| Now two forces act on the same particle. We want one single force that has the same effect.
 p7| Draw the two forces from the same point. We call them P and Q.
 p8| From the tip of P, draw a line parallel to Q.
 p9| From the tip of Q, draw a line parallel to P.
@@ -44,7 +40,16 @@ p18| Now watch what happens when I change the angle between the forces.
 p19| When the angle is small, the resultant is big. The forces are helping each other.
 p20| When the angle is large, the resultant is small. They are fighting each other.
 p21| Same two forces. Different angle. Different answer. +0.8
-# tri | The triangle rule
+# vec | What is a vector?
+v1| Look at what just happened. Forty and thirty gave us fifty, and not seventy.
+v2| So forces do not add like normal numbers.
+v3| Quantities like this are called vectors. They have a magnitude and a direction, and they add by the parallelogram law.
+v4| A velocity is also a vector. So is a displacement, and so is an acceleration.
+v5| Mass, time and temperature are different. They have a size, but no direction. We call them scalars, and they add like normal numbers.
+v6| When we write a vector by hand, we put a small arrow above the letter. Without the arrow, the letter is only the magnitude.
+v7| Two vectors are equal if they have the same magnitude and the same direction. They do not have to start at the same point.
+v8| And the negative of a vector has the same magnitude, but it points the opposite way. Add the two, and you get zero. +0.8
+# tri | Adding vectors
 t1| The parallelogram works every time. But there is a faster way to draw it.
 t2| Look at the side across from Q. It has the same length and the same direction as Q.
 t3| So we can move Q there. Its tail now sits at the tip of P.
@@ -53,34 +58,12 @@ t5| This is the triangle rule. People also call it tip to tail.
 t6| Does the order matter? Let's start with Q, and then add P.
 t7| We get the other half of the parallelogram. The resultant is exactly the same.
 t8| So P plus Q equals Q plus P.
+w1| Subtraction uses the same idea. To find P minus Q, you add the negative of Q.
+w2| So turn Q around, and go tip to tail again.
 t9| It also works for more than two forces. Put each one at the tip of the one before.
 t10| The resultant closes the shape. From the first tail, to the last tip.
+w3| This is the polygon rule. And here too, the order does not matter.
 t11| One warning. We moved Q only in the drawing, to add the vectors. The real force still acts on the hook. +0.8
-# calc | The law of cosines and the law of sines
-c1| You could draw this to scale, and measure R with a ruler. That is a good check. But we want an exact answer.
-c2| So we use the triangle, and two formulas from trigonometry.
-c3| The first is the law of cosines. It finds the magnitude.
-c4| R squared equals P squared plus Q squared, minus two P Q, times the cosine of B.
-c5| B is the angle inside the triangle, between P and Q. It sits across from R.
-c6| Be careful here. B is not the angle between the two ropes.
-c7| When both forces start at the same point, the angle between them is theta.
-c8| When we move Q to the tip of P, the angle inside the triangle is one hundred and eighty degrees, minus theta.
-c9| Mixing up these two angles is a very easy mistake to make.
-c10| Check it with our hook. The ropes are at ninety degrees, so B is also ninety. The cosine of ninety is zero, and we are back to Pythagoras.
-c11| The second formula is the law of sines. It finds the direction.
-c12| Q over the sine of A, equals R over the sine of B.
-c13| Each side is divided by the sine of the angle across from it.
-c14| A is the angle between P and R. Once we have it, we know where R points. +0.8
-# fin | Back to our hook
-k1| Let's finish our hook. P is forty, Q is thirty, R is fifty, and B is ninety degrees.
-k2| The sine of A is thirty times the sine of ninety, over fifty. That is zero point six.
-k3| So A is about thirty seven degrees.
-k4| Now the first question has a full answer. The hook is pulled with fifty newtons, at thirty seven degrees above the horizontal. +0.6
-k5| And the plan is the same for any two forces.
-k6| One. Draw the triangle.
-k7| Two. Find the angle inside it.
-k8| Three. Use the law of cosines to get the magnitude.
-k9| Four. Use the law of sines to get the direction. +0.8
 # ex | Example: two cables on a bolt
 e1| Now let's solve one full example.
 e2| Two cables pull on a bolt.
@@ -88,19 +71,28 @@ e3| P is eighty newtons, at fifteen degrees above the horizontal.
 e4| Q is fifty newtons, at fifty five degrees above the horizontal.
 e5| Find the magnitude and the direction of the resultant.
 e6| Pause here if you want to try it first. +2.5
-e7| Step one. Draw the triangle. Put P first. Then put Q at its tip.
-e8| R closes the triangle.
-e9| Step two. Find the angle inside. The angle between the cables is fifty five minus fifteen. That is forty degrees.
+x1| First, the strategy. The two forces act on one point. So we can use the parallelogram law, or the triangle rule.
+x2| Let us start with a drawing. This is the graphical solution.
+x3| Choose a scale, and draw P and Q at their real angles.
+x4| Complete the parallelogram, and draw the diagonal.
+x5| Now measure it. The ruler gives about one hundred and twenty three newtons, and the protractor gives about thirty degrees.
+x6| But this answer is only as good as your drawing. For an exact answer, we use trigonometry. +0.6
+x7| Now use the triangle rule. Put Q at the tip of P, and R closes the triangle.
+x8| We know two sides. So we need the angle between them, inside the triangle. We call it B.
+x9| The angle between the cables is fifty five minus fifteen. That is forty degrees.
 e10| So B is one hundred and eighty minus forty. That is one hundred and forty degrees. +0.6
-e11| Step three. Use the law of cosines.
+x10| The law of cosines gives the magnitude.
+c4| R squared equals P squared plus Q squared, minus two P Q, times the cosine of B.
 e12| Eighty squared, plus fifty squared, minus two times eighty times fifty, times the cosine of one hundred and forty.
 e13| The cosine of one hundred and forty is negative. So the last part becomes positive, and R gets bigger. That makes sense, because the cables help each other.
 e14| R squared is about fifteen thousand and twenty eight. So R is about one hundred and twenty three newtons. +0.8
-e15| Step four. Use the law of sines to find A.
+x11| The law of sines gives the direction. We look for A, the angle between P and R.
+c12| Q over the sine of A, equals R over the sine of B.
 e16| The sine of A is fifty times the sine of one hundred and forty, over one hundred and twenty two point six. That is zero point two six two.
 e17| So A is fifteen point two degrees. +0.6
 e18| But A is measured from P, not from the horizontal. And P is already at fifteen degrees.
 e19| So we add them. The resultant is at thirty point two degrees above the horizontal. +0.8
+x12| Now look back, and think. The two methods gave the same answer.
 e20| Does it make sense? The angle is between fifteen and fifty five. And it is closer to P, because P is the bigger force.
 e21| The magnitude is less than one hundred and thirty, which is the most these two forces can give. So the answer passes both checks. +1
 # end | What to remember

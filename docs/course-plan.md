@@ -65,8 +65,8 @@ Long videos are titled with the lesson name, so people can find them in search. 
 Target length: about 10 minutes, with YouTube chapters. Each lesson gets 3 shorts of 1 to 2 minutes.
 
 1. Hook question and the answer in one line
-2. The idea, seen on a real object
-3. The rule, built up on screen
-4. The common mistake
-5. One full worked example at the end: a problem type from the book, with our own numbers, wording and drawing
+2. The topic in the textbook's order: definitions first, then each rule, with the textbook's terms
+3. Each idea shown on a real object, with the common mistake pointed out
+4. One full worked example at the end: a problem type from the book, with our own numbers, wording and drawing. Strategy, solution by drawing, exact solution, then look back and check
+5. Shorts take one idea of the lesson and explain it with the same rule and terms
 6. A problem for the viewer, and a link to the next lesson

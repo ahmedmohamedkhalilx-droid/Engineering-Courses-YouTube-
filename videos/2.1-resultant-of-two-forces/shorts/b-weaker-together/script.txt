@@ -3,12 +3,12 @@ b1| Can two forces be weaker than one?
 b2| Yes. And you can see it with two ropes.
 b3| The first rope pulls with forty newtons. The second pulls with thirty.
 b4| Put them in the same direction, and they help each other fully. The total is seventy newtons. That is the most you can get.
-b5| Now I open the angle between them.
+b5| Now I open the angle between them, and use the parallelogram law each time.
 b6| At sixty degrees, the total is about sixty one.
 b7| At ninety degrees, it is fifty.
 b8| Keep going. At one hundred and twenty degrees, it is about thirty six.
 b9| Look at that. One rope alone gives forty. Now both ropes together give less than that.
 b10| At one hundred and eighty degrees, they pull in opposite directions. Forty minus thirty is only ten newtons.
 b11| So the same two forces can give you anything from ten to seventy. It only depends on the angle.
-b12| This is why engineers care about the direction of a force, and not only its size.
+b12| This is why a force is a vector. Its direction matters as much as its size.
 b13| Want to calculate it for any angle? The full lesson is on my YouTube channel, The Engineer. +1.5

@@ -25,9 +25,6 @@ def hook(M, S):
         hook_pose(parts, 90 - 50 * math.sin(u * math.pi * 2) * math.sin(u * math.pi), ramp(t, S('h2', .2), .8), ramp(t, S('h3', .2), .8), ramp(t, S('h6', .02), .7), ramp(t, S('h6', .14), .9))
         parts[-1].look(near.lerp(HOOK.pos, c), tgt.lerp(HOOK.tgt, c))
     return update
-def answer(M, S):
-    parts = hook_parts(M); parts[-1].look(HOOK.pos, HOOK.tgt)
-    return lambda t: hook_pose(parts, 90, 1, 1, 1, ramp(t, S('k4', .3), 1))
 V = .04; BOLT = Front(330, 850, 6.6 / V, -.62)    # 6.6 pixels per newton
 def bolt(M, S):
     prim('primitive_plane_add', M['wall'], size=80, location=(0, .62, 0), rotation=(math.pi / 2, 0, 0)); lights(tgt=(1, 0, 1)); g = obj('bolt', None); g.location = BOLT.behind(-.1); Y = (math.pi / 2, 0, 0)
@@ -58,5 +55,5 @@ def door(M, S):
         a = math.radians(38 * ramp(t, S('f9', .22), 1.1) * (1 - ramp(t, S('f9', .55), .5)) + 5 * ramp(t, S('f9', .72), 1)); g.rotation_euler = (0, 0, a); second = t > S('f9', .56)
         r, u = (.16, ramp(t, S('f9', .62), .5)) if second else (1.7, ramp(t, S('f9', .08), .5) * (1 - ramp(t, S('f9', .5), .3))); n = Vector((-math.sin(a), math.cos(a), 0)); tip = Vector((r * math.cos(a), r * math.sin(a), 1.3)) - n * .1; A.set(tip - n * 1.25, n, 1.25, u)
     return update
-if __name__ == '__main__': run({'hook': ('hook', hook, lambda S: 0, lambda S: S('h8') + .3), 'force': ('force', door, lambda S: S('f9') - .1, lambda S: S('f10') + .4),
-     'fin': ('fin', answer, lambda S: S('k4') - .3, lambda S: S('k5') + .4), 'ex': ('ex', bolt, lambda S: 0, lambda S: S('e7') + .6)})
+if __name__ == '__main__': run({'hook': ('hook', hook, lambda S: 0, lambda S: S('h8') + .3), 'force': ('force', door, lambda S: S('f9') - .1, lambda S: S('g2') + .4),
+     'ex': ('ex', bolt, lambda S: 0, lambda S: S('x1') + .6)})

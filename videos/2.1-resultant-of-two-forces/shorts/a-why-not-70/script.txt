@@ -4,9 +4,9 @@ a2| Two ropes pull on one hook. One pulls to the right with forty newtons. The o
 a3| Most people add them and say seventy newtons.
 a4| That is only true if both ropes pull in the same direction.
 a5| Here they don't. One pulls right, and one pulls up. So they only help each other a little.
-a6| A force is not just a number. It is an arrow. It has a size, and it has a direction.
-a7| So we add the arrows. Draw a line parallel to each rope, and you get a rectangle.
-a8| The diagonal is the real pull on the hook. We call it the resultant.
+a6| A force is not just a number. It is a vector. It has a magnitude, and it has a direction.
+a7| So we use the parallelogram law. From the tip of each force, draw a line parallel to the other one.
+a8| The diagonal is one force with the same effect as the two together. We call it the resultant.
 a9| Now use Pythagoras. Forty squared plus thirty squared is two thousand five hundred.
 a10| The square root is fifty newtons. Not seventy.
 a11| And the direction? The hook feels one pull, about thirty seven degrees above the horizontal.
