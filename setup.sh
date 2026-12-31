@@ -27,5 +27,9 @@ for k in core scene-setup animation hardsurface-modeling camera-framing lighting
   cp -r "$tmp/skills/blender-$k/." ~/.claude/skills/blender-$k/
 done
 rm -rf "$tmp"
+# Skill finder: searches https://skills.sh (fixed version)
+FS=d39719a60cc463f507bec94c362b15b2bdd08a4e
+mkdir -p ~/.claude/skills/find-skills
+curl -fsSL "https://raw.githubusercontent.com/vercel-labs/skills/$FS/skills/find-skills/SKILL.md" -o ~/.claude/skills/find-skills/SKILL.md
 # The narrator's voice is a separate, larger install (about 14 GB): tools/voicestudio.sh install
 npx hyperframes doctor
