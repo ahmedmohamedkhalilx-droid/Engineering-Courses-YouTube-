@@ -5,7 +5,7 @@ d3| Two forces act on one point. P is eighty newtons, and Q is fifty. The angle 
 d4| You want the resultant. So you write the law of cosines, and you put in forty degrees.
 d5| You get about fifty three newtons. And that is wrong.
 d6| Here is how you can tell. The two forces point almost the same way, so they help each other. The answer must be bigger than eighty.
-d7| So what happened? The formula needs a triangle. So we use the triangle rule, and move Q to the tip of P.
+d7| So what happened? The formula needs a triangle. So we use the triangle rule, and move Q to the tip of P. +0.00371
 d8| Now look at the angle inside. It is not forty anymore.
 d9| It is one hundred and eighty minus forty. That is one hundred and forty degrees.
 d10| Put that in, and you get about one hundred and twenty three newtons. Now it makes sense.
