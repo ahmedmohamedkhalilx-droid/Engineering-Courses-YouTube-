@@ -11,8 +11,8 @@ for (const [a, b] of [[0, two[0]], [two[1], Z]]) { tag('40\\text{ N}', C.P, [o[0
 label({ tex: 'R', size: 84, on: S('a8', .3), off: Z, p: (t) => { const e = [q(t)[0] + 40 * k - o[0], q(t)[1] - o[1]], n = Math.hypot(...e); return [o[0] + e[0] * .5 + 88 * e[1] / n, o[1] + e[1] * .5 - 88 * e[0] / n]; } });
 M('40+30=70\\text{ N}\\,?', 520, S('a3', .3), { x: 540, off: S('a6') }); seg({ a: [300, 565], b: [780, 475], c: C.acc, w: 12, on: S('a5'), off: S('a6'), grow: .3 });
 label({ note: 'only in the same direction', p: [610, 640], on: S('a4', .4), off: S('a6') });
-label({ note: 'a vector', p: [540, 500], size: 100, on: S('a6', .25), off: S('a7') }); label({ text: 'magnitude and direction', p: [540, 625], size: 62, c: C.mut, on: S('a6', .55), off: S('a7') });
-label({ text: 'Parallelogram law', p: [540, 500], size: 76, cls: 'b', on: S('a7', .1), off: S('a9') }); label({ note: 'the resultant', p: [540, 630], size: 92, on: S('a8', .6), off: S('a9') });
+label({ note: 'a vector', p: [540, 540], size: 100, on: S('a6', .25), off: S('a7') }); label({ text: 'magnitude and direction', p: [540, 655], size: 62, c: C.mut, on: S('a6', .55), off: S('a7') });
+label({ text: 'Parallelogram law', p: [540, 515], size: 76, cls: 'b', on: S('a7', .1), off: S('a9') }); label({ note: 'the resultant', p: [540, 630], size: 92, on: S('a8', .6), off: S('a9') });
 M('R^2=40^2+30^2=2500', 520, S('a9', .2), { off: S('a11'), size: 68 }); box({ r: [540, 640, 420, 120], on: S('a10', .2), off: S('a13') }); M('R=50\\text{ N}', 640, S('a10', .25), { off: S('a13') });
 arc({ o, r: 250, a1: 0, a2: 36.87, c: C.mut, on: S('a11', .4), off: S('a13'), label: { tex: '37^\\circ', d: 74, size: 60 } });
 label({ note: 'one rope, same effect', p: [540, 520], size: 72, on: S('a12', .3), off: S('a13') });
