@@ -5,16 +5,15 @@
 
 **Description:**
 
-How to find the resultant of two forces in Statics, using the parallelogram law, the triangle rule, the law of cosines and the law of sines. One full example is solved step by step at the end.
+How to find the resultant of two forces in Statics: the force on a particle, the parallelogram law, vectors and scalars, the triangle rule, the polygon rule and vector subtraction. At the end, one full example is solved twice: first by drawing, then exactly with the law of cosines and the law of sines.
 
 0:00 The resultant of two forces
-0:46 What is a force?
+0:46 The force on a particle
 1:55 The parallelogram law
-3:26 The triangle rule
-4:21 The law of cosines and the law of sines
-5:36 Back to our hook
-6:15 Example: two cables on a bolt
-8:12 What to remember
+3:07 What is a vector?
+4:01 Adding vectors: triangle rule and polygon rule
+5:09 Example: two cables on a bolt
+7:55 What to remember
 
 Your turn: P is 60 N along the horizontal, and Q is 40 N at 60° above it. Find R and its angle, and write your answer in the comments.
 
@@ -22,7 +21,7 @@ Next lesson: Components of a Force (Statics 2.2)
 
 The drawings and the example are original. The narration is an AI voice.
 
-**Tags:** resultant of two forces, parallelogram law, triangle rule, statics, engineering mechanics, vector addition, law of cosines, law of sines, engineering statics
+**Tags:** resultant of two forces, parallelogram law, triangle rule, polygon rule, vectors and scalars, statics, engineering mechanics, vector addition, law of cosines, law of sines, engineering statics
 **Category:** Education. **Made for kids:** no. **Playlist:** Statics
 **Subtitles:** `subtitles.srt`. **Thumbnail:** `thumbnail.png`
 

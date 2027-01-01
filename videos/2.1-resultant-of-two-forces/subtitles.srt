@@ -31,397 +31,369 @@ By the end of this lesson, you will be able to find that answer for any two forc
 This is Statics, lesson two point one. The resultant of two forces.
 
 9
-00:00:32,553 --> 00:00:38,065
-First we look at what a force really is. Then the parallelogram law, and the triangle rule.
+00:00:32,553 --> 00:00:38,872
+First, we look at the force itself, and at the parallelogram law. Then we see what makes a force a vector.
 
 10
-00:00:38,565 --> 00:00:44,805
-After that, two formulas that do the math for us. And at the end, one full example, step by step.
+00:00:39,371 --> 00:00:45,662
+After that, the rules for adding vectors. And at the end, one full problem, solved in two ways.
 
 11
-00:00:46,733 --> 00:00:48,489
+00:00:47,567 --> 00:00:49,323
 Let's start with the force itself.
 
 12
-00:00:48,989 --> 00:00:53,091
+00:00:49,823 --> 00:00:53,925
 A force is a push or a pull that one body applies on another.
 
 13
-00:00:53,591 --> 00:00:55,545
+00:00:54,425 --> 00:00:56,379
 To describe it, you need three things.
 
 14
-00:00:56,045 --> 00:01:01,124
-The first is the magnitude. That is how strong it is. We measure it in newtons.
+00:00:56,879 --> 00:01:00,898
+The first is the point of application. That is where the force acts.
 
 15
-00:01:01,625 --> 00:01:05,988
-One newton is small. It is about the weight of a small apple.
-
-16
-00:01:06,488 --> 00:01:12,870
-The second is the direction. A pull to the right and a pull to the left do very different things.
-
-17
-00:01:13,370 --> 00:01:19,130
-We give the direction as an angle, measured from a line we choose. Usually that line is the horizontal.
-
-18
-00:01:19,630 --> 00:01:23,405
-The third is the point of application. That is where the force acts.
-
-19
-00:01:23,905 --> 00:01:29,800
+00:01:01,398 --> 00:01:07,293
 Push a door near the handle, and it opens easily. Push it near the hinge, and it barely moves.
 
+16
+00:01:07,793 --> 00:01:12,913
+The second is the magnitude. That is how strong the force is. We measure it in newtons.
+
+17
+00:01:13,413 --> 00:01:17,776
+One newton is small. It is about the weight of a small apple.
+
+18
+00:01:18,276 --> 00:01:22,116
+The third is the direction. And the direction has two parts.
+
+19
+00:01:22,616 --> 00:01:31,416
+One is the line of action. That is the straight line the force acts along. We give its angle from a line we choose, and usually that is the horizontal.
+
 20
-00:01:30,300 --> 00:01:35,699
-We draw a force as an arrow. The length shows the magnitude. The arrow head shows the direction.
+00:01:31,916 --> 00:01:37,196
+The other is the sense. That is which way the force points along the line. We show it with the arrow head.
 
 21
-00:01:36,199 --> 00:01:41,390
-So if ten newtons is one centimeter, then forty newtons is four centimeters.
+00:01:37,696 --> 00:01:41,940
+So we draw a force as an arrow, and we can draw it to scale.
 
 22
-00:01:41,889 --> 00:01:47,489
-Something that has a magnitude and a direction, and adds in the way you are about to see, is called a vector.
+00:01:42,440 --> 00:01:47,631
+So if ten newtons is one centimeter, then forty newtons is four centimeters.
 
 23
-00:01:47,989 --> 00:01:53,887
+00:01:48,130 --> 00:01:54,028
 In this lesson, both forces act on the same point. So we treat the hook as a particle. That means we ignore its size.
 
 24
-00:01:55,800 --> 00:01:58,973
-Now let's add two forces. Start with the easy cases.
+00:01:55,933 --> 00:02:01,860
+Now two forces act on the same particle. We want one single force that has the same effect.
 
 25
-00:01:59,473 --> 00:02:06,168
-If both ropes pull in the same direction, the forces simply add. Forty plus thirty is seventy newtons.
-
-26
-00:02:06,669 --> 00:02:11,999
-If they pull in opposite directions, they subtract. Forty minus thirty is ten newtons.
-
-27
-00:02:12,499 --> 00:02:18,419
-But most of the time, the forces are at an angle. Then the answer is somewhere between ten and seventy.
-
-28
-00:02:18,919 --> 00:02:20,437
-Here is how to find it.
-
-29
-00:02:20,937 --> 00:02:24,978
+00:02:02,360 --> 00:02:06,401
 Draw the two forces from the same point. We call them P and Q.
 
-30
-00:02:25,478 --> 00:02:28,892
+26
+00:02:06,901 --> 00:02:10,315
 From the tip of P, draw a line parallel to Q.
 
-31
-00:02:29,392 --> 00:02:32,321
+27
+00:02:10,815 --> 00:02:13,744
 From the tip of Q, draw a line parallel to P.
 
-32
-00:02:32,820 --> 00:02:35,367
+28
+00:02:14,244 --> 00:02:16,791
 The two lines meet, and you get a parallelogram.
 
-33
-00:02:35,867 --> 00:02:38,047
+29
+00:02:17,291 --> 00:02:19,471
 Now draw the diagonal from the starting point.
 
-34
-00:02:38,548 --> 00:02:41,583
+30
+00:02:19,971 --> 00:02:23,006
 This diagonal is the resultant. We call it R.
 
-35
-00:02:42,083 --> 00:02:45,562
+31
+00:02:23,507 --> 00:02:26,986
 R is one force that does the same job as P and Q together.
 
-36
-00:02:46,062 --> 00:02:51,491
+32
+00:02:27,485 --> 00:02:32,914
 This is the parallelogram law. It does not come from a proof. It comes from experiments.
 
-37
-00:02:51,991 --> 00:02:57,183
+33
+00:02:33,414 --> 00:02:38,606
 Let's test it on our hook. Forty to the right, and thirty up. The parallelogram is a rectangle.
 
-38
-00:02:57,682 --> 00:03:04,206
+34
+00:02:39,106 --> 00:02:45,630
 The diagonal of a rectangle comes from Pythagoras. Forty squared plus thirty squared is two thousand five hundred.
 
-39
-00:03:04,706 --> 00:03:06,946
+35
+00:02:46,129 --> 00:02:48,369
 The square root is fifty newtons.
 
-40
-00:03:07,446 --> 00:03:10,978
+36
+00:02:48,869 --> 00:02:52,401
 Now watch what happens when I change the angle between the forces.
 
-41
-00:03:11,478 --> 00:03:16,019
+37
+00:02:52,901 --> 00:02:57,442
 When the angle is small, the resultant is big. The forces are helping each other.
 
-42
-00:03:16,519 --> 00:03:20,995
+38
+00:02:57,942 --> 00:03:02,418
 When the angle is large, the resultant is small. They are fighting each other.
 
-43
-00:03:21,494 --> 00:03:25,174
+39
+00:03:02,918 --> 00:03:06,598
 Same two forces. Different angle. Different answer.
 
+40
+00:03:08,500 --> 00:03:13,620
+Look at what just happened. Forty and thirty gave us fifty, and not seventy.
+
+41
+00:03:14,120 --> 00:03:16,680
+So forces do not add like normal numbers.
+
+42
+00:03:17,180 --> 00:03:23,891
+Quantities like this are called vectors. They have a magnitude and a direction, and they add by the parallelogram law.
+
+43
+00:03:24,391 --> 00:03:29,288
+A velocity is also a vector. So is a displacement, and so is an acceleration.
+
 44
-00:03:27,100 --> 00:03:31,355
-The parallelogram works every time. But there is a faster way to draw it.
+00:03:29,788 --> 00:03:37,375
+Mass, time and temperature are different. They have a size, but no direction. We call them scalars, and they add like normal numbers.
 
 45
-00:03:31,855 --> 00:03:36,752
-Look at the side across from Q. It has the same length and the same direction as Q.
+00:03:37,876 --> 00:03:44,730
+When we write a vector by hand, we put a small arrow above the letter. Without the arrow, the letter is only the magnitude.
 
 46
-00:03:37,252 --> 00:03:41,228
-So we can move Q there. Its tail now sits at the tip of P.
+00:03:45,229 --> 00:03:52,690
+Two vectors are equal if they have the same magnitude and the same direction. They do not have to start at the same point.
 
 47
-00:03:41,727 --> 00:03:46,078
-The resultant goes from the tail of the first force, to the tip of the last one.
+00:03:53,190 --> 00:04:00,070
+And the negative of a vector has the same magnitude, but it points the opposite way. Add the two, and you get zero.
 
 48
-00:03:46,579 --> 00:03:50,259
-This is the triangle rule. People also call it tip to tail.
+00:04:01,000 --> 00:04:06,255
+The parallelogram works every time. But there is a faster way to draw it.
 
 49
-00:03:50,759 --> 00:03:54,678
-Does the order matter? Let's start with Q, and then add P.
+00:04:06,755 --> 00:04:11,652
+Look at the side across from Q. It has the same length and the same direction as Q.
 
 50
-00:03:55,178 --> 00:04:00,346
-We get the other half of the parallelogram. The resultant is exactly the same.
+00:04:12,152 --> 00:04:16,128
+So we can move Q there. Its tail now sits at the tip of P.
 
 51
-00:04:00,846 --> 00:04:03,541
-So P plus Q equals Q plus P.
+00:04:16,627 --> 00:04:20,978
+The resultant goes from the tail of the first force, to the tip of the last one.
 
 52
-00:04:04,042 --> 00:04:08,479
-It also works for more than two forces. Put each one at the tip of the one before.
+00:04:21,479 --> 00:04:25,159
+This is the triangle rule. People also call it tip to tail.
 
 53
-00:04:08,979 --> 00:04:13,299
-The resultant closes the shape. From the first tail, to the last tip.
+00:04:25,659 --> 00:04:29,578
+Does the order matter? Let's start with Q, and then add P.
 
 54
-00:04:13,799 --> 00:04:20,018
-One warning. We moved Q only in the drawing, to add the vectors. The real force still acts on the hook.
+00:04:30,078 --> 00:04:35,246
+We get the other half of the parallelogram. The resultant is exactly the same.
 
 55
-00:04:21,933 --> 00:04:28,813
-You could draw this to scale, and measure R with a ruler. That is a good check. But we want an exact answer.
+00:04:35,746 --> 00:04:38,441
+So P plus Q equals Q plus P.
 
 56
-00:04:29,313 --> 00:04:33,225
-So we use the triangle, and two formulas from trigonometry.
+00:04:38,942 --> 00:04:44,114
+Subtraction uses the same idea. To find P minus Q, you add the negative of Q.
 
 57
-00:04:33,725 --> 00:04:37,546
-The first is the law of cosines. It finds the magnitude.
+00:04:44,614 --> 00:04:47,406
+So turn Q around, and go tip to tail again.
 
 58
-00:04:38,046 --> 00:04:43,482
-R squared equals P squared plus Q squared, minus two P Q, times the cosine of B.
+00:04:47,906 --> 00:04:52,343
+It also works for more than two forces. Put each one at the tip of the one before.
 
 59
-00:04:43,982 --> 00:04:48,942
-B is the angle inside the triangle, between P and Q. It sits across from R.
+00:04:52,842 --> 00:04:57,162
+The resultant closes the shape. From the first tail, to the last tip.
 
 60
-00:04:49,442 --> 00:04:53,800
-Be careful here. B is not the angle between the two ropes.
+00:04:57,662 --> 00:05:01,342
+This is the polygon rule. And here too, the order does not matter.
 
 61
-00:04:54,299 --> 00:04:58,387
-When both forces start at the same point, the angle between them is theta.
+00:05:01,842 --> 00:05:08,061
+One warning. We moved Q only in the drawing, to add the vectors. The real force still acts on the hook.
 
 62
-00:04:58,887 --> 00:05:05,287
-When we move Q to the tip of P, the angle inside the triangle is one hundred and eighty degrees, minus theta.
-
-63
-00:05:05,787 --> 00:05:09,366
-Mixing up these two angles is a very easy mistake to make.
-
-64
-00:05:09,866 --> 00:05:18,506
-Check it with our hook. The ropes are at ninety degrees, so B is also ninety. The cosine of ninety is zero, and we are back to Pythagoras.
-
-65
-00:05:19,006 --> 00:05:23,105
-The second formula is the law of sines. It finds the direction.
-
-66
-00:05:23,606 --> 00:05:27,286
-Q over the sine of A, equals R over the sine of B.
-
-67
-00:05:27,786 --> 00:05:31,062
-Each side is divided by the sine of the angle across from it.
-
-68
-00:05:31,562 --> 00:05:35,382
-A is the angle between P and R. Once we have it, we know where R points.
-
-69
-00:05:37,300 --> 00:05:42,393
-Let's finish our hook. P is forty, Q is thirty, R is fifty, and B is ninety degrees.
-
-70
-00:05:42,893 --> 00:05:47,808
-The sine of A is thirty times the sine of ninety, over fifty. That is zero point six.
-
-71
-00:05:48,308 --> 00:05:50,802
-So A is about thirty seven degrees.
-
-72
-00:05:51,301 --> 00:05:58,134
-Now the first question has a full answer. The hook is pulled with fifty newtons, at thirty seven degrees above the horizontal.
-
-73
-00:05:59,234 --> 00:06:01,800
-And the plan is the same for any two forces.
-
-74
-00:06:02,300 --> 00:06:03,695
-One. Draw the triangle.
-
-75
-00:06:04,195 --> 00:06:06,498
-Two. Find the angle inside it.
-
-76
-00:06:06,998 --> 00:06:10,489
-Three. Use the law of cosines to get the magnitude.
-
-77
-00:06:10,989 --> 00:06:13,823
-Four. Use the law of sines to get the direction.
-
-78
-00:06:15,733 --> 00:06:17,797
+00:05:09,967 --> 00:05:12,031
 Now let's solve one full example.
 
-79
-00:06:18,297 --> 00:06:19,951
+63
+00:05:12,531 --> 00:05:14,185
 Two cables pull on a bolt.
 
-80
-00:06:20,451 --> 00:06:24,423
+64
+00:05:14,685 --> 00:05:18,657
 P is eighty newtons, at fifteen degrees above the horizontal.
 
-81
-00:06:24,923 --> 00:06:29,007
+65
+00:05:19,157 --> 00:05:23,241
 Q is fifty newtons, at fifty five degrees above the horizontal.
 
-82
-00:06:29,507 --> 00:06:32,547
+66
+00:05:23,741 --> 00:05:26,781
 Find the magnitude and the direction of the resultant.
 
-83
-00:06:33,047 --> 00:06:35,238
+67
+00:05:27,281 --> 00:05:29,472
 Pause here if you want to try it first.
 
-84
-00:06:38,238 --> 00:06:44,006
-Step one. Draw the triangle. Put P first. Then put Q at its tip.
+68
+00:05:32,472 --> 00:05:40,291
+First, the strategy. The two forces act on one point. So we can use the parallelogram law, or the triangle rule.
 
-85
-00:06:44,506 --> 00:06:46,549
-R closes the triangle.
+69
+00:05:40,791 --> 00:05:43,978
+Let us start with a drawing. This is the graphical solution.
 
-86
-00:06:47,049 --> 00:06:55,047
-Step two. Find the angle inside. The angle between the cables is fifty five minus fifteen. That is forty degrees.
+70
+00:05:44,478 --> 00:05:47,991
+Choose a scale, and draw P and Q at their real angles.
 
-87
-00:06:55,547 --> 00:07:00,822
+71
+00:05:48,491 --> 00:05:51,485
+Complete the parallelogram, and draw the diagonal.
+
+72
+00:05:51,985 --> 00:05:57,940
+Now measure it. The ruler gives about one hundred and twenty three newtons, and the protractor gives about thirty degrees.
+
+73
+00:05:58,440 --> 00:06:03,675
+But this answer is only as good as your drawing. For an exact answer, we use trigonometry.
+
+74
+00:06:04,775 --> 00:06:09,759
+Now use the triangle rule. Put Q at the tip of P, and R closes the triangle.
+
+75
+00:06:10,259 --> 00:06:15,954
+We know two sides. So we need the angle between them, inside the triangle. We call it B.
+
+76
+00:06:16,454 --> 00:06:21,615
+The angle between the cables is fifty five minus fifteen. That is forty degrees.
+
+77
+00:06:22,115 --> 00:06:27,390
 So B is one hundred and eighty minus forty. That is one hundred and forty degrees.
 
-88
-00:07:01,922 --> 00:07:04,322
-Step three. Use the law of cosines.
+78
+00:06:28,491 --> 00:06:31,043
+The law of cosines gives the magnitude.
 
-89
-00:07:04,822 --> 00:07:11,000
+79
+00:06:31,543 --> 00:06:36,979
+R squared equals P squared plus Q squared, minus two P Q, times the cosine of B.
+
+80
+00:06:37,478 --> 00:06:43,656
 Eighty squared, plus fifty squared, minus two times eighty times fifty, times the cosine of one hundred and forty.
 
-90
-00:07:11,500 --> 00:07:20,104
+81
+00:06:44,157 --> 00:06:52,761
 The cosine of one hundred and forty is negative. So the last part becomes positive, and R gets bigger. That makes sense, because the cables help each other.
 
-91
-00:07:20,604 --> 00:07:26,588
+82
+00:06:53,261 --> 00:06:59,245
 R squared is about fifteen thousand and twenty eight. So R is about one hundred and twenty three newtons.
 
-92
-00:07:27,888 --> 00:07:31,500
-Step four. Use the law of sines to find A.
+83
+00:07:00,545 --> 00:07:05,263
+The law of sines gives the direction. We look for A, the angle between P and R.
 
-93
-00:07:32,000 --> 00:07:40,160
+84
+00:07:05,763 --> 00:07:09,443
+Q over the sine of A, equals R over the sine of B.
+
+85
+00:07:09,943 --> 00:07:18,103
 The sine of A is fifty times the sine of one hundred and forty, over one hundred and twenty two point six. That is zero point two six two.
 
-94
-00:07:40,660 --> 00:07:43,198
+86
+00:07:18,603 --> 00:07:21,141
 So A is fifteen point two degrees.
 
-95
-00:07:44,298 --> 00:07:48,774
+87
+00:07:22,241 --> 00:07:26,717
 But A is measured from P, not from the horizontal. And P is already at fifteen degrees.
 
-96
-00:07:49,274 --> 00:07:54,412
+88
+00:07:27,217 --> 00:07:32,355
 So we add them. The resultant is at thirty point two degrees above the horizontal.
 
-97
-00:07:55,712 --> 00:08:03,679
+89
+00:07:33,655 --> 00:07:37,481
+Now look back, and think. The two methods gave the same answer.
+
+90
+00:07:37,981 --> 00:07:45,948
 Does it make sense? The angle is between fifteen and fifty five. And it is closer to P, because P is the bigger force.
 
-98
-00:08:04,179 --> 00:08:11,219
+91
+00:07:46,448 --> 00:07:53,488
 The magnitude is less than one hundred and thirty, which is the most these two forces can give. So the answer passes both checks.
 
-99
-00:08:13,333 --> 00:08:15,112
+92
+00:07:55,600 --> 00:07:57,379
 Let's finish with what to remember.
 
-100
-00:08:15,612 --> 00:08:19,616
+93
+00:07:57,879 --> 00:08:01,883
 Forces do not add like normal numbers. They add like arrows.
 
-101
-00:08:20,116 --> 00:08:22,688
+94
+00:08:02,383 --> 00:08:04,955
 Draw the parallelogram, or go tip to tail.
 
-102
-00:08:23,188 --> 00:08:27,789
+95
+00:08:05,455 --> 00:08:10,056
 Use the law of cosines for the size, and the law of sines for the direction.
 
-103
-00:08:28,289 --> 00:08:31,009
+96
+00:08:10,556 --> 00:08:13,276
 And always ask if the answer makes sense.
 
-104
-00:08:31,509 --> 00:08:38,155
+97
+00:08:13,776 --> 00:08:20,422
 Now one for you. P is sixty newtons, along the horizontal. Q is forty newtons, at sixty degrees above it.
 
-105
-00:08:38,655 --> 00:08:42,240
+98
+00:08:20,922 --> 00:08:24,507
 Find R and its angle, and write your answer in the comments.
 
-106
-00:08:43,740 --> 00:08:49,089
+99
+00:08:26,007 --> 00:08:31,356
 In the next lesson we do the opposite. We take one force, and split it into two.
 
-107
-00:08:49,589 --> 00:08:50,406
+100
+00:08:31,856 --> 00:08:32,673
 See you there.

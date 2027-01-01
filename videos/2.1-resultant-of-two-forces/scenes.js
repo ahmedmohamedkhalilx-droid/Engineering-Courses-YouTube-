@@ -119,7 +119,7 @@ tri() {
 ex() {
   label({ text: PART.title, p: [96, 92], align: 'left', size: 48, cls: 'b', on: 0, off: PART.dur - .5 }); const o = [330, 850], k = 6.6, F = forces(o, k, 80, 15, 50, 55), g1 = S('x1') + .1, G = S('x7') - .1, mv = (t) => ramp(t, S('x7', .25), 1.5), sh = [F.p[0] - o[0], F.p[1] - o[1]];
   shot({ on: -9, off: g1 }); // the bolt, cables and first arrows in 3D, same origin and scale; the flat arrows take over at the strategy
-  seg({ a: o, b: [960, 850], dash: true, on: S('e3', .5), off: G }); arc({ o, r: 300, a1: 0, a2: 15, c: C.P, on: S('e3', .6), off: S('x5') - .1, label: { tex: '15^\\circ', d: 62 } }); arc({ o, r: 205, a1: 0, a2: 55, c: C.Q, on: S('e4', .6), off: S('x5') - .1, label: { tex: '55^\\circ', d: 60, turn: 8 } });
+  seg({ a: o, b: [960, 850], dash: true, on: S('e3', .5), off: G }); arc({ o, r: 300, a1: 0, a2: 15, c: C.P, on: S('e3', .6), off: S('x5') - .1, label: { tex: '15^\\circ', d: 62 } }); arc({ o, r: 205, a1: 0, a2: 55, c: C.Q, on: S('e4', .6), off: S('x4', .5) - .1, label: { tex: '55^\\circ', d: 60, turn: 8 } });
   arrow({ a: o, b: F.p, c: C.P, w: 17, on: g1, grow: .01, label: { tex: 'P', d: -60, size: 64, at: .95, on: S('e3', .15) } });
   arrow({ a: (t) => [o[0] + sh[0] * mv(t), o[1] + sh[1] * mv(t)], b: (t) => [F.q[0] + sh[0] * mv(t), F.q[1] + sh[1] * mv(t)], c: C.Q, w: 17, on: g1, grow: .01, label: { tex: 'Q', on: S('e4', .15), size: 64, d: (t) => 56 - 112 * mv(t), at: .7 } });
   const X = { x: 1450 }, H = (text, l, off) => label({ text, p: [1450, 250], cls: 'b', size: 52, c: C.mut, on: S(l), off });
